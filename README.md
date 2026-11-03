@@ -1,212 +1,189 @@
-```{=html}
-<!--
-  GitHub Profile README
-  Clear, recruiter-friendly, and easy to scan.
--->
-```
-::: {align="center"}
-# Hi, I'm Kamrul Hasan 👋
+<div align="center">
 
-### Software Engineer \| Full-Stack Web Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:0F172A&height=220&section=header&text=Kamrul%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Kamrul Hasan header">
 
-I build modern web applications, practical backend APIs, and
-user-friendly interfaces.
+Building useful products with clean code and thoughtful design.
 
-**React · Next.js · TypeScript · Node.js · NestJS · Python · FastAPI**
+React · Next.js · TypeScript · Node.js · NestJS · Python · FastAPI · Flutter
 
-```{=html}
+<br>
+
+<a href="https://kamrul-hasan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:kamrulkoche@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/kamrul-hasan-koche/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/kamrulkoche"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<br><br>
+<img src="https://komarev.com/ghpvc/?username=kamrulkoche&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile views">
+
+</div>
+
+👋 About Me
+
+I'm a Software Engineer based in Dhaka, Bangladesh, with a B.Sc. in Software Engineering from American International University-Bangladesh (AIUB).
+
+I build full-stack web applications — from responsive user interfaces to backend APIs, databases, authentication, and deployment. I enjoy turning real requirements into reliable and easy-to-use software.
+
+💼 Currently working as a Software Engineer.
+
+💻 Main focus: Frontend and Backend Development.
+
+⚙️ Experienced with React, Next.js, TypeScript, Node.js, NestJS, and Python/FastAPI.
+
+📱 Also work with Flutter for mobile application development.
+
+🤖 Interested in practical AI integrations and workflow automation.
+
+🤝 Open to collaboration and software engineering opportunities.
+
+🧰 Technologies I Use
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+Frontend
+
 <p>
-```
-`<a href="https://kamrul-hasan.vercel.app">`{=html}
-`<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">`{=html}
-`</a>`{=html} `<a href="mailto:kamrulkoche@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">`{=html}
-`</a>`{=html}
-`<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">`{=html}
-`</a>`{=html} `<a href="https://github.com/kamrulkoche">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">`{=html}
-`</a>`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" alt="Frontend stack">
 </p>
-```
-`<img src="https://komarev.com/ghpvc/?username=kamrulkoche&label=Profile%20views&color=2563EB&style=flat" alt="Profile views">`{=html}
-:::
 
-------------------------------------------------------------------------
+Backend
 
-## 👨‍💻 About Me
-
-I'm a Software Engineer based in Dhaka, Bangladesh, with a B.Sc. in
-Software Engineering from American International University-Bangladesh
-(AIUB).
-
-I enjoy building products from the user interface to the backend:
-creating responsive web experiences, developing REST APIs, connecting
-databases, and integrating third-party services.
-
-My main focus is **full-stack web development**, with hands-on
-experience in React, Next.js, TypeScript, Node.js, NestJS, and
-Python/FastAPI. I also work with Flutter when a project needs a mobile
-application.
-
--   💼 Currently working as a **Software Engineer**.
--   🧩 Interested in clean code, maintainable architecture, and solving
-    real product problems.
--   🔌 Enjoy building APIs, authentication flows, dashboards, and
-    database-driven applications.
--   🤖 Exploring practical AI integrations and developer-workflow
-    automation.
--   🤝 Open to meaningful collaboration and software engineering
-    opportunities.
-
-------------------------------------------------------------------------
-
-## 🛠️ Tech Stack
-
-The tools and technologies I use most often:
-
-### Frontend
-
-```{=html}
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" alt="Frontend technologies">`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,fastapi" alt="Backend stack">
 </p>
-```
-### Backend & APIs
 
-```{=html}
+Databases
+
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,fastapi" alt="Backend technologies">`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases">
 </p>
-```
-### Databases
 
-```{=html}
+</td>
+<td width="50%" valign="top">
+
+Mobile
+
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases">`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile stack">
 </p>
-```
-### Mobile Development
 
-```{=html}
+Cloud & Deployment
+
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile technologies">`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=docker,aws,vercel,linux,nginx" alt="Cloud and deployment">
 </p>
-```
-### Tools & Deployment
 
-```{=html}
+Tools
+
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=git,github,bitbucket,docker,aws,vercel,postman,figma,vscode,linux" alt="Tools and platforms">`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,figma,vscode" alt="Development tools">
 </p>
-```
-### Also familiar with
 
--   Authentication: JWT, OAuth 2.0, Clerk
--   API documentation: Swagger / OpenAPI
--   State management: Redux, BLoC
--   Development practices: responsive design, REST API integration, Git
-    workflows, and Agile/Scrum
+</td>
+</tr>
+</table>
 
-------------------------------------------------------------------------
+Other experience: REST APIs · JWT · OAuth 2.0 · Clerk · Swagger/OpenAPI · Redux · BLoC · Agile/Scrum
 
-## 🚀 What I Build
+🚀 What I Build
 
-  -----------------------------------------------------------------------
-  Area                                What I work on
-  ----------------------------------- -----------------------------------
-  **Web applications**                Responsive interfaces, dashboards,
-                                      admin panels, and reusable
-                                      components with React and Next.js.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-  **Backend systems**                 REST APIs, authentication,
-                                      role-based access, and business
-                                      logic with NestJS and FastAPI.
+🌐 Web Applications
 
-  **Database-driven features**        Data modelling, queries, search,
-                                      filtering, pagination, and
-                                      integrations with SQL and NoSQL
-                                      databases.
+Responsive websites, dashboards, admin panels, reusable components, and user-focused interfaces using React and Next.js.
 
-  **Mobile applications**             Flutter applications with
-                                      structured state management and API
-                                      integration.
+</td>
+<td width="50%" valign="top">
 
-  **AI integrations**                 Practical integrations with AI APIs
-                                      to improve product features and
-                                      development workflows.
-  -----------------------------------------------------------------------
+⚙️ Backend & APIs
 
-------------------------------------------------------------------------
+REST APIs, authentication, role-based access, business logic, and integrations using NestJS and FastAPI.
 
-## 📌 Selected Work
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Here are some areas represented in my development experience and
-projects:
+🗄️ Database Features
 
--   **Vehicle marketplace:** Vehicle listings, search and filtering,
-    authentication, and auction-related user flows.
--   **Business websites and CMS:** Responsive company websites with
-    portfolio sections and content-management features.
--   **Web application backends:** REST APIs, database integration,
-    authentication, and admin functionality.
--   **Mobile application features:** Flutter UI, API integration, and
-    BLoC-based state management.
+Database design, queries, search, filtering, pagination, and SQL/NoSQL integrations.
 
-For project details, live demos, and additional work, visit my
-**[Portfolio](https://kamrul-hasan.vercel.app)**.
+</td>
+<td width="50%" valign="top">
 
-------------------------------------------------------------------------
+📱 Mobile & AI Features
 
-## 📊 GitHub Activity
+Flutter applications, API integration, structured state management, and practical AI-powered features.
 
-::: {align="center"}
-`<img height="170" src="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&hide_border=true&theme=transparent" alt="Kamrul's GitHub statistics">`{=html}
-`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">`{=html}
+</td>
+</tr>
+</table>
 
-`<br>`{=html}
+📌 Selected Project Experience
 
-`<img src="https://streak-stats.demolab.com?user=kamrulkoche&hide_border=true&theme=transparent" alt="GitHub contribution streak">`{=html}
-:::
+Project Area
 
-------------------------------------------------------------------------
+Highlights
 
-## 🌱 Currently Learning
+Vehicle Marketplace
 
--   Improving backend architecture and API design.
--   Building reliable applications with Docker and deployment workflows.
--   Learning more about cloud infrastructure and CI/CD.
--   Exploring AI-powered features and practical automation.
+Vehicle listings, search and filters, authentication, auction and order-related workflows.
 
-------------------------------------------------------------------------
+Business Websites & CMS
 
-## 🤝 Let's Connect
+Responsive company websites, portfolio sections, and content-management features.
 
-Have a project idea, a development opportunity, or a technical question?
-Feel free to reach out.
+Backend Applications
 
-```{=html}
-<p align="center">
-```
-`<a href="mailto:kamrulkoche@gmail.com">`{=html}Email`</a>`{=html} ·
-`<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">`{=html}LinkedIn`</a>`{=html}
-· `<a href="https://github.com/kamrulkoche">`{=html}GitHub`</a>`{=html}
-·
-`<a href="https://kamrul-hasan.vercel.app">`{=html}Portfolio`</a>`{=html}
-```{=html}
-</p>
-```
-::: {align="center"}
-**Thanks for visiting my profile!** ⭐
-:::
+REST APIs, database integration, authentication, and admin functionality.
+
+Mobile Applications
+
+Flutter UI, API integration, and BLoC-based state management.
+
+➡️ Explore my projects and demos: kamrul-hasan.vercel.app
+
+📈 GitHub Overview
+
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages">
+<br><br>
+<img src="https://streak-stats.demolab.com?user=kamrulkoche&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+<br><br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kamrulkoche&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph">
+</div>
+
+🌱 Currently Improving
+
+Backend architecture and scalable API design
+
+Docker, CI/CD, and deployment workflows
+
+Cloud infrastructure and environment management
+
+AI-powered application features and developer automation
+
+🤝 Let's Connect
+
+I'm always happy to connect with developers, discuss ideas, and explore opportunities to build useful software.
+
+<div align="center">
+
+<a href="mailto:kamrulkoche@gmail.com"><img src="https://img.shields.io/badge/Email-kamrulkoche%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/kamrul-hasan-koche/"><img src="https://img.shields.io/badge/LinkedIn-Kamrul%20Hasan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/kamrulkoche"><img src="https://img.shields.io/badge/GitHub-kamrulkoche-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://kamrul-hasan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+
+<br><br>
+
+Thanks for visiting my profile! ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:2563EB&height=110&section=footer" width="100%" alt="Footer">
+
+</div>
