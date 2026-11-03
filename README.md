@@ -1,377 +1,212 @@
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                         HEADER BANNER                              -->
-<!--   Theme-adaptive: uses prefers-color-scheme to switch palettes     -->
-<!-- ════════════════════════════════════════════════════════════════ -->
-
-<a href="https://github.com/kamrulkoche">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,1:203a43,2:2c5364&height=240&section=header&text=Kamrul%20Hasan&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Next.js%20%E2%80%A2%20Nest.js%20%E2%80%A2%20Cloud&descSize=18&descAlignY=58&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://capsule-render.vercel.app/api?type=waving&color=0:36D1DC,1:5B86E5,2:6366F1&height=240&section=header&text=Kamrul%20Hasan&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Next.js%20%E2%80%A2%20Nest.js%20%E2%80%A2%20Cloud&descSize=18&descAlignY=58&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36D1DC,1:5B86E5,2:6366F1&height=240&section=header&text=Kamrul%20Hasan&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Next.js%20%E2%80%A2%20Nest.js%20%E2%80%A2%20Cloud&descSize=18&descAlignY=58&animation=fadeIn" alt="header banner" />
-  </picture>
-</a>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5B86E5&center=true&vCenter=true&width=720&lines=Building+modern+web+apps+with+Next.js+%26+Nest.js;Designing+clean+REST+APIs+%26+scalable+databases;Shipping+with+Docker%2C+CI%2FCD%2C+and+cloud-ready+deploys;Exploring+AI-assisted+development+workflows)](https://github.com/kamrulkoche)
-
-<br />
-
-**From UI to API, database, and deployment** — I turn complex requirements into <br />
-**simple, scalable, and automated workflows.**
-
-<br />
-
-<a href="mailto:kamrulkoche@gmail.com"><img src="https://img.shields.io/badge/Email-kamrulkoche%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/kamrul-hasan-485b42200/"><img src="https://img.shields.io/badge/LinkedIn-Kamrul%20Hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/kamrulkoche"><img src="https://img.shields.io/badge/GitHub-kamrulkoche-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://drive.google.com/file/d/1rMNK2sa9hUhQMIbNRHPkRqy9dKXawVMH/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-PDF-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=kamrulkoche&label=Profile%20views&color=5B86E5&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/kamrulkoche?tab=followers"><img src="https://img.shields.io/github/followers/kamrulkoche?label=Followers&style=for-the-badge&color=5B86E5&logo=github&logoColor=white&labelColor=24292F" alt="GitHub followers" /></a>
-<a href="https://github.com/kamrulkoche"><img src="https://img.shields.io/github/stars/kamrulkoche?label=Stars&style=for-the-badge&color=5B86E5&logo=github&logoColor=white&labelColor=24292F" alt="GitHub stars" /></a>
-
-</div>
-
-<br />
-
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                            ABOUT                                   -->
-<!-- ════════════════════════════════════════════════════════════════ -->
-
-## <samp>&gt; About me</samp>
-
-<table>
-<tr>
-<td valign="top" width="55%">
-
-<br />
-
-- BSc in **Computer Science** — [**AIUB**](https://www.aiub.edu/) *(2024)*
-- Core focus: **Next.js**, **React**, **Nest.js**, REST APIs, relational DBs
-- Stretching into **containerization**, **cloud-ready deploy**, **AI tooling**, and **workflow automation**
-- Open to **collaboration** and pragmatic, production-minded discussions
-
-<br />
-
-> *"Simple, working software shipped today beats perfect software shipped never."*
-
-</td>
-<td valign="top" width="45%">
-
-```yaml
-name:      Kamrul Hasan
-role:      Full-stack Web Developer
-location:  Dhaka, Bangladesh
-stack:     [Next.js, Nest.js, PostgreSQL, Docker]
-focus:     Clean APIs · Scalable UI · CI/CD
-learning:  Cloud · AI · GitHub Actions
-open_to:   [Full-time, Open-source collab]
+```{=html}
+<!--
+  GitHub Profile README
+  Clear, recruiter-friendly, and easy to scan.
+-->
 ```
+::: {align="center"}
+# Hi, I'm Kamrul Hasan 👋
 
-</td>
-</tr>
-</table>
+### Software Engineer \| Full-Stack Web Developer
 
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+I build modern web applications, practical backend APIs, and
+user-friendly interfaces.
 
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                    WHAT I'M BUILDING                              -->
-<!-- ════════════════════════════════════════════════════════════════ -->
+**React · Next.js · TypeScript · Node.js · NestJS · Python · FastAPI**
 
-## <samp>&gt; What I'm building right now</samp>
+```{=html}
+<p>
+```
+`<a href="https://kamrul-hasan.vercel.app">`{=html}
+`<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">`{=html}
+`</a>`{=html} `<a href="mailto:kamrulkoche@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">`{=html}
+`</a>`{=html}
+`<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">`{=html}
+`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">`{=html}
+`</a>`{=html} `<a href="https://github.com/kamrulkoche">`{=html}
+`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">`{=html}
+`</a>`{=html}
+```{=html}
+</p>
+```
+`<img src="https://komarev.com/ghpvc/?username=kamrulkoche&label=Profile%20views&color=2563EB&style=flat" alt="Profile views">`{=html}
+:::
 
-<table>
-<tr>
-<td width="50%" valign="top">
+------------------------------------------------------------------------
 
-#### Backend & APIs
-A scalable **NestJS + PostgreSQL** backend with JWT auth, role-based access control, and Swagger-documented REST endpoints.
+## 👨‍💻 About Me
 
-</td>
-<td width="50%" valign="top">
+I'm a Software Engineer based in Dhaka, Bangladesh, with a B.Sc. in
+Software Engineering from American International University-Bangladesh
+(AIUB).
 
-#### Frontend & UX
-**Next.js** dashboards using server actions, RSC, and Tailwind — clean, fast, and accessible by default.
+I enjoy building products from the user interface to the backend:
+creating responsive web experiences, developing REST APIs, connecting
+databases, and integrating third-party services.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+My main focus is **full-stack web development**, with hands-on
+experience in React, Next.js, TypeScript, Node.js, NestJS, and
+Python/FastAPI. I also work with Flutter when a project needs a mobile
+application.
 
-#### DevOps & Automation
-Reusable **Docker** + **GitHub Actions** templates so a project goes from `git push` to live with a single command.
+-   💼 Currently working as a **Software Engineer**.
+-   🧩 Interested in clean code, maintainable architecture, and solving
+    real product problems.
+-   🔌 Enjoy building APIs, authentication flows, dashboards, and
+    database-driven applications.
+-   🤖 Exploring practical AI integrations and developer-workflow
+    automation.
+-   🤝 Open to meaningful collaboration and software engineering
+    opportunities.
 
-</td>
-<td width="50%" valign="top">
+------------------------------------------------------------------------
 
-#### AI-Assisted Tooling
-Small **AI helpers** integrated into the dev workflow — code review, doc drafting, and repetitive-task automation.
+## 🛠️ Tech Stack
 
-</td>
-</tr>
-</table>
+The tools and technologies I use most often:
 
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+### Frontend
 
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                          TECH STACK                                -->
-<!--          skillicons.dev — uniform icons, theme-neutral             -->
-<!-- ════════════════════════════════════════════════════════════════ -->
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" alt="Frontend technologies">`{=html}
+```{=html}
+</p>
+```
+### Backend & APIs
 
-## <samp>&gt; Tech I work with</samp>
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,fastapi" alt="Backend technologies">`{=html}
+```{=html}
+</p>
+```
+### Databases
 
-<div align="center">
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases">`{=html}
+```{=html}
+</p>
+```
+### Mobile Development
 
-<table>
-<tr>
-<td align="center" width="180"><b>Languages</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&perline=10" alt="Languages" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Frontend</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,materialui&perline=10" alt="Frontend" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Backend &amp; Data</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb&perline=10" alt="Backend & Data" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>DevOps &amp; Cloud</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,aws,vercel,netlify&perline=10" alt="DevOps & Cloud" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>AI &amp; Data</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=openai,sklearn,pandas,numpy&perline=10" alt="AI & Data" />
-</td>
-</tr>
-<tr>
-<td align="center"><b>Tools</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion&perline=10" alt="Tools" />
-</td>
-</tr>
-</table>
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile technologies">`{=html}
+```{=html}
+</p>
+```
+### Tools & Deployment
 
-</div>
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=git,github,bitbucket,docker,aws,vercel,postman,figma,vscode,linux" alt="Tools and platforms">`{=html}
+```{=html}
+</p>
+```
+### Also familiar with
 
-<br />
+-   Authentication: JWT, OAuth 2.0, Clerk
+-   API documentation: Swagger / OpenAPI
+-   State management: Redux, BLoC
+-   Development practices: responsive design, REST API integration, Git
+    workflows, and Agile/Scrum
 
-> **Docker** — images, compose, reproducible setups &nbsp;·&nbsp;
-> **Cloud** — deploy patterns, env & secrets hygiene <br />
-> **Automation** — CI, scripted workflows, repeatable releases &nbsp;·&nbsp;
-> **AI** — API integration & practical use in the dev workflow
+------------------------------------------------------------------------
 
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+## 🚀 What I Build
 
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                         GITHUB STATS                               -->
-<!--   Every card uses <picture> for dark/light theme adaptation        -->
-<!-- ════════════════════════════════════════════════════════════════ -->
+  -----------------------------------------------------------------------
+  Area                                What I work on
+  ----------------------------------- -----------------------------------
+  **Web applications**                Responsive interfaces, dashboards,
+                                      admin panels, and reusable
+                                      components with React and Next.js.
 
-## <samp>&gt; GitHub Stats</samp>
+  **Backend systems**                 REST APIs, authentication,
+                                      role-based access, and business
+                                      logic with NestJS and FastAPI.
 
-<div align="center">
+  **Database-driven features**        Data modelling, queries, search,
+                                      filtering, pagination, and
+                                      integrations with SQL and NoSQL
+                                      databases.
 
-<!-- Stats card + Top languages -->
-<a href="https://github.com/kamrulkoche">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&title_color=5B86E5&icon_color=5B86E5" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Kamrul's GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=5B86E5" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
-  </picture>
-</a>
+  **Mobile applications**             Flutter applications with
+                                      structured state management and API
+                                      integration.
 
-<br /><br />
+  **AI integrations**                 Practical integrations with AI APIs
+                                      to improve product features and
+                                      development workflows.
+  -----------------------------------------------------------------------
 
-<!-- Streak stats -->
-<a href="https://git.io/streak-stats">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://streak-stats.demolab.com?user=kamrulkoche&theme=tokyonight&hide_border=true&background=0D1117" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://streak-stats.demolab.com?user=kamrulkoche&theme=default&hide_border=true&background=FFFFFF&ring=5B86E5&fire=5B86E5&currStreakLabel=5B86E5" />
-    <img src="https://streak-stats.demolab.com?user=kamrulkoche&theme=default&hide_border=true" alt="GitHub Streak" />
-  </picture>
-</a>
+------------------------------------------------------------------------
 
-<br /><br />
+## 📌 Selected Work
 
-<!-- Profile summary cards -->
-<a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamrulkoche&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamrulkoche&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kamrulkoche&theme=default" alt="Profile Details" />
-  </picture>
-</a>
-<a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamrulkoche&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamrulkoche&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamrulkoche&theme=default" alt="Repos per Language" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kamrulkoche&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kamrulkoche&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kamrulkoche&theme=default" alt="Most Commit Language" />
-  </picture>
-</a>
-<a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamrulkoche&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamrulkoche&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kamrulkoche&theme=default" alt="Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kamrulkoche&theme=tokyonight&utcOffset=6" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kamrulkoche&theme=default&utcOffset=6" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kamrulkoche&theme=default&utcOffset=6" alt="Productive Time" />
-  </picture>
-</a>
+Here are some areas represented in my development experience and
+projects:
 
-<br /><br />
+-   **Vehicle marketplace:** Vehicle listings, search and filtering,
+    authentication, and auction-related user flows.
+-   **Business websites and CMS:** Responsive company websites with
+    portfolio sections and content-management features.
+-   **Web application backends:** REST APIs, database integration,
+    authentication, and admin functionality.
+-   **Mobile application features:** Flutter UI, API integration, and
+    BLoC-based state management.
 
-<!-- Contribution activity graph -->
-<a href="https://github.com/kamrulkoche">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-readme-activity-graph.vercel.app/graph?username=kamrulkoche&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-readme-activity-graph.vercel.app/graph?username=kamrulkoche&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20Activity&color=5B86E5&line=5B86E5&point=36D1DC" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kamrulkoche&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
-  </picture>
-</a>
+For project details, live demos, and additional work, visit my
+**[Portfolio](https://kamrul-hasan.vercel.app)**.
 
-<br /><br />
+------------------------------------------------------------------------
 
-<!-- Snake animation (requires GitHub Action — see notes below) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamrulkoche/kamrulkoche/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamrulkoche/kamrulkoche/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation eating contributions" src="https://raw.githubusercontent.com/kamrulkoche/kamrulkoche/output/github-contribution-grid-snake.svg" />
-</picture>
+## 📊 GitHub Activity
 
-<br /><br />
+::: {align="center"}
+`<img height="170" src="https://github-readme-stats.vercel.app/api?username=kamrulkoche&show_icons=true&hide_border=true&theme=transparent" alt="Kamrul's GitHub statistics">`{=html}
+`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">`{=html}
 
-<!-- Trophies -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://github-profile-trophy.vercel.app/?username=kamrulkoche&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://github-profile-trophy.vercel.app/?username=kamrulkoche&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" />
-    <img src="https://github-profile-trophy.vercel.app/?username=kamrulkoche&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
-  </picture>
-</a>
+`<br>`{=html}
 
-</div>
+`<img src="https://streak-stats.demolab.com?user=kamrulkoche&hide_border=true&theme=transparent" alt="GitHub contribution streak">`{=html}
+:::
 
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+------------------------------------------------------------------------
 
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                       LEVELING UP                                  -->
-<!-- ════════════════════════════════════════════════════════════════ -->
+## 🌱 Currently Learning
 
-## <samp>&gt; Currently leveling up</samp>
+-   Improving backend architecture and API design.
+-   Building reliable applications with Docker and deployment workflows.
+-   Learning more about cloud infrastructure and CI/CD.
+-   Exploring AI-powered features and practical automation.
 
-<table>
-<tr>
-<th align="left">Area</th>
-<th align="left">Focus</th>
-</tr>
-<tr>
-<td><b>Docker</b></td>
-<td>Multi-stage builds, compose stacks, slim production images</td>
-</tr>
-<tr>
-<td><b>Cloud</b></td>
-<td>AWS fundamentals, env &amp; secrets management, zero-downtime deploys</td>
-</tr>
-<tr>
-<td><b>AI</b></td>
-<td>LLM API integration, prompt design, AI-assisted developer tooling</td>
-</tr>
-<tr>
-<td><b>Automation</b></td>
-<td>GitHub Actions for CI/CD, release flows, code quality gates</td>
-</tr>
-<tr>
-<td><b>System Design</b></td>
-<td>Caching, queues, scalable API patterns, observability basics</td>
-</tr>
-</table>
+------------------------------------------------------------------------
 
-![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+## 🤝 Let's Connect
 
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                         LET'S CONNECT                              -->
-<!-- ════════════════════════════════════════════════════════════════ -->
+Have a project idea, a development opportunity, or a technical question?
+Feel free to reach out.
 
-## <samp>&gt; Let's connect</samp>
-
-<div align="center">
-
-Have a problem worth solving, a project to ship, or just want to talk shop? <br />
-I reply to **email** the fastest, and I'm active on **LinkedIn**.
-
-<br />
-
-<a href="mailto:kamrulkoche@gmail.com"><img src="https://img.shields.io/badge/Say_hi-kamrulkoche%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/kamrul-hasan-485b42200/"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/kamrulkoche"><img src="https://img.shields.io/badge/Follow-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-</div>
-
-<br />
-
-<!-- ════════════════════════════════════════════════════════════════ -->
-<!--                            FOOTER                                  -->
-<!--   Theme-adaptive waving footer banner                              -->
-<!-- ════════════════════════════════════════════════════════════════ -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,1:203a43,2:2c5364&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)"
-          srcset="https://capsule-render.vercel.app/api?type=waving&color=0:36D1DC,1:5B86E5,2:6366F1&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36D1DC,1:5B86E5,2:6366F1&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70&animation=fadeIn" alt="footer" />
-</picture>
-
-<div align="center">
-<sub>Last updated: May 2026 &nbsp;·&nbsp; Crafted with care by <b>Kamrul Hasan</b></sub>
-</div>
+```{=html}
+<p align="center">
+```
+`<a href="mailto:kamrulkoche@gmail.com">`{=html}Email`</a>`{=html} ·
+`<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">`{=html}LinkedIn`</a>`{=html}
+· `<a href="https://github.com/kamrulkoche">`{=html}GitHub`</a>`{=html}
+·
+`<a href="https://kamrul-hasan.vercel.app">`{=html}Portfolio`</a>`{=html}
+```{=html}
+</p>
+```
+::: {align="center"}
+**Thanks for visiting my profile!** ⭐
+:::
