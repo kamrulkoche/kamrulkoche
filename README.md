@@ -64,7 +64,7 @@ An interactive storefront concept, rebuilt from a published design reference. Ga
 
 ### Flutter Weather
 
-A weather app with city search, hourly and 7-day forecasts, and a full English and Bangla interface. Features are separated into data, domain and presentation layers.
+A weather app with city search, hourly and 7-day forecasts, and a full English and Bangla interface. The sign-in feature follows clean architecture, with separate data, domain and presentation layers.
 
 `Flutter` `Dart` `BLoC` `Provider` `Dio` `Open-Meteo API`
 
@@ -87,4 +87,4 @@ A weather app with city search, hourly and 7-day forecasts, and a full English a
 
 [LinkedIn](https://www.linkedin.com/in/kamrul-hasan-koche/) · [Portfolio](https://kamrul-hasan.vercel.app) · [GitHub](https://github.com/kamrulkoche)
 
-I enjoy the whole path from a rough requirement to software someone uses, and I learn something on each one. If you're building something similar, I'd be glad to hear from you.
+I like taking a rough requirement through to software people use, and there is always something to learn on the way. If that's the kind of work your team does, I'd be glad to hear from you.
