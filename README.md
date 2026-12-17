@@ -16,12 +16,12 @@ I like typed code, clear boundaries between layers, and tests around the parts t
 
 ## Experience
 
-| Role | Company | Period | Focus |
+| Position | Company | Duration | Responsibilities |
 | :-- | :-- | :-- | :-- |
-| **Software Engineer** | [Hedaya Global Solutions](https://www.hgspro.com/) | Sep 2025 – Present | Used-vehicle marketplace (web and Flutter), corporate website and CMS |
-| **Junior Software Engineer** | [Lamp Techs](https://lamptechs.com/) | May 2025 – Aug 2025 | Workspace rental platform, role-based dashboards, company website |
-| **Junior Software Engineer** | TAPPWARE Solutions Limited | Dec 2023 – Mar 2025 | React and Next.js interfaces for national government platforms |
-| **Engineer Intern** | TAPPWARE Solutions Limited | Sep 2023 – Dec 2023 | Web development, API integration, testing |
+| **Software Engineer** | [Hedaya Global Solutions](https://www.hgspro.com/) | Sep 2025 – Present | Used-vehicle marketplace (web and Flutter), corporate website and CMS. |
+| **Junior Software Engineer** | [Lamp Techs](https://lamptechs.com/) | May 2025 – Aug 2025 | Workspace rental platform, role-based dashboards, company website. |
+| **Junior Software Engineer** | [TAPPWARE Solutions Limited](https://tappware.com/) | Dec 2023 – Mar 2025 | Developed React and Next.js interfaces for national government platforms. |
+| **Engineer Intern** | [TAPPWARE Solutions Limited](https://tappware.com/) | Sep 2023 – Dec 2023 | Web development, API integration, and testing. |
 
 B.Sc. in Software Engineering, American International University-Bangladesh (AIUB)
 
