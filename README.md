@@ -10,7 +10,7 @@ I build web applications with React, Next.js and TypeScript, the Python and Node
 
 ## Overview
 
-I have 3+ years of experience, starting in frontend and growing into full-stack work. Most of my time goes into product interfaces: search and filtering, dashboards, authentication flows, and bilingual, responsive pages. I also build the REST APIs and database queries behind them.
+I have 3.6+ years of experience, starting in frontend and growing into full-stack work. Most of my time goes into product interfaces: search and filtering, dashboards, authentication flows, and bilingual, responsive pages. I also build the REST APIs and database queries behind them.
 
 I like typed code, clear boundaries between layers, and tests around the parts that would hurt to break. I'm interested in frontend and full-stack roles on products that people rely on day to day.
 
