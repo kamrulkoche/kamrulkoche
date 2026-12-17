@@ -38,37 +38,83 @@ B.Sc. in Software Engineering, American International University-Bangladesh (AIU
 
 ## Featured projects
 
-### NextHire AI
+### SP Used Vehicles
 
-A job finder that collects postings from public job boards and ranks them against each user's preferences. Scoring uses Gemini and falls back to a rule-based scorer when the model is unavailable. Includes saved jobs, an application tracker and an admin panel.
+<a href="https://www.spusedvehicles.com/"><img src="assets/projects/sp-used-vehicles.png" width="100%" alt="SP Used Vehicles home page with the vehicle search form"></a>
 
-`Next.js` `TypeScript` `Redux-Saga` `FastAPI` `MongoDB` `Gemini API`
+A marketplace for Japanese used vehicles and machinery, with detailed search filters, vehicle listings and auctions. I work on the Next.js frontend: search and filtering, listings, vehicle details, auction workflows and Clerk authentication.
 
-[Live demo](https://nexthire-frontend-xi.vercel.app) · [Frontend](https://github.com/kamrulkoche/nexthire-frontend) · [Backend](https://github.com/kamrulkoche/nexthire-backend)
+`Next.js` `TypeScript` `Redux` `Clerk` `FastAPI` `PostgreSQL`
 
-### Doctor Tracker
+**[Visit live website](https://www.spusedvehicles.com/)**
 
-An admin application for managing doctors and their patients, with an analytics dashboard. Sessions use JWTs in HTTP-only cookies with CSRF protection, and search, filtering and pagination all run in the database. Covered by API, unit and end-to-end tests.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Next.js` `TypeScript` `Express` `MongoDB` `TanStack Query` `Playwright`
+<a href="https://hgspro.com/"><img src="assets/projects/hedaya-global-solutions.png" width="100%" alt="Hedaya Global Solutions home page"></a>
 
-[Live demo](https://doctor-tracker-frontend-inky-eta.vercel.app) · [Source](https://github.com/kamrulkoche/doctor-tracker-full-stack)
+### Hedaya Global Solutions
 
-### Arcline Rail Store
+Corporate website for a software development company, presenting its services, portfolio, team and blog. I built the site and its admin CMS.
 
-An interactive storefront concept, rebuilt from a published design reference. Garments hang on a draggable rail, turn to face you on hover, and open into a 360° product view, with cart, search and filters.
+`Next.js` `FastAPI` `PostgreSQL`
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion`
+**[Visit live website](https://hgspro.com/)**
 
-[Live demo](https://rail-store-phi.vercel.app) · [Source](https://github.com/kamrulkoche/rail-store)
+</td>
+<td width="50%" valign="top">
 
-### Flutter Weather
+<a href="https://smmsolvear.com/"><img src="assets/projects/smm-solvear.png" width="100%" alt="SMM Solvear home page"></a>
 
-A weather app with city search, hourly and 7-day forecasts, and a full English and Bangla interface. The sign-in feature follows clean architecture, with separate data, domain and presentation layers.
+### SMM Solvear
 
-`Flutter` `Dart` `BLoC` `Provider` `Dio` `Open-Meteo API`
+A social media marketing panel with services grouped by network, delivery and refill terms shown before payment, order tracking and API ordering.
 
-[Source](https://github.com/kamrulkoche/weather_apk)
+`React` `Tailwind CSS`
+
+**[Visit live website](https://smmsolvear.com/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://vloo.co/"><img src="assets/projects/vloo.png" width="100%" alt="Vloo home page with workspace search"></a>
+
+### Vloo
+
+A platform for booking desks in real company offices by the day. At Lamp Techs, I built responsive interfaces and role-based dashboards for listings, seats and pricing.
+
+`Next.js` `Tailwind CSS` `Redux`
+
+**[Visit live website](https://vloo.co/)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://surokkha.gov.bd/"><img src="assets/projects/surokkha.png" width="100%" alt="Surokkha vaccine certificate page"></a>
+
+### Surokkha
+
+Bangladesh's national COVID-19 vaccination platform, now serving vaccine certificates. I contributed frontend interfaces as part of the TAPPWARE team.
+
+`Next.js` `React`
+
+**[Visit live website](https://surokkha.gov.bd/)**
+
+</td>
+</tr>
+</table>
+
+## Personal projects
+
+Code you can read:
+
+- **NextHire AI:** job finder that ranks public postings against your preferences. [Frontend](https://github.com/kamrulkoche/nexthire-frontend) · [Backend](https://github.com/kamrulkoche/nexthire-backend) · [Demo](https://nexthire-frontend-xi.vercel.app)
+- **Doctor Tracker:** full-stack admin app for doctors and patients. [Source](https://github.com/kamrulkoche/doctor-tracker-full-stack) · [Demo](https://doctor-tracker-frontend-inky-eta.vercel.app)
+- **Arcline Rail Store:** interactive storefront concept, rebuilt from a published design reference. [Source](https://github.com/kamrulkoche/rail-store) · [Demo](https://rail-store-phi.vercel.app)
+- **Flutter Weather:** forecasts in English and Bangla. [Source](https://github.com/kamrulkoche/weather_apk)
 
 ## What I'm working on
 
