@@ -1,277 +1,90 @@
-<div align="center">
+# Hi, I'm Kamrul Hasan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:0F172A&height=220&section=header&text=Kamrul%20Hasan&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Header">
+**Software Engineer · Frontend & Full Stack Developer** — Dhaka, Bangladesh
 
-### Building modern applications with clean code and thoughtful design.
+I build web applications with React, Next.js and TypeScript, the Python and Node.js APIs behind them, and the Flutter apps that share those APIs.
 
-**React · Next.js · TypeScript · Node.js · NestJS · Python · FastAPI · Flutter**
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=vercel&logoColor=white)](https://kamrul-hasan.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2937?style=flat-square)](https://www.linkedin.com/in/kamrul-hasan-koche/)
+[![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:kamrulkoche@gmail.com)
 
-<br>
+## Overview
 
-<a href="https://kamrul-hasan.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-<a href="mailto:kamrulkoche@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://github.com/kamrulkoche">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+I have 3+ years of experience, starting in frontend and growing into full-stack work. Most of my time goes into product interfaces: search and filtering, dashboards, authentication flows, and bilingual, responsive pages. I also build the REST APIs and database queries behind them.
 
-<br><br>
+I like typed code, clear boundaries between layers, and tests around the parts that would hurt to break. I'm interested in frontend and full-stack roles on products that people rely on day to day.
 
-<img src="https://komarev.com/ghpvc/?username=kamrulkoche&label=PROFILE%20VIEWS&color=2563EB&style=flat-square">
+## Experience
 
-</div>
+| Role | Company | Period | Focus |
+| :-- | :-- | :-- | :-- |
+| **Software Engineer** | [Hedaya Global Solutions](https://www.hgspro.com/) | Sep 2025 – Present | Used-vehicle marketplace (web and Flutter), corporate website and CMS |
+| **Junior Software Engineer** | [Lamp Techs](https://lamptechs.com/) | May 2025 – Aug 2025 | Workspace rental platform, role-based dashboards, company website |
+| **Junior Software Engineer** | TAPPWARE Solutions Limited | Dec 2023 – Mar 2025 | React and Next.js interfaces for national government platforms |
+| **Engineer Intern** | TAPPWARE Solutions Limited | Sep 2023 – Dec 2023 | Web development, API integration, testing |
 
----
+B.Sc. in Software Engineering, American International University-Bangladesh (AIUB)
 
-## 👨‍💻 About Me
+## Technical skills
 
-I'm a **Software Engineer based in Dhaka, Bangladesh**, with a B.Sc. in Software Engineering from **American International University-Bangladesh (AIUB)**.
+| Area | Technologies |
+| :-- | :-- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind" height="36" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,nestjs,express" height="36" alt="Python, FastAPI, Node.js, NestJS, Express"> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" height="36" alt="Flutter, Dart"> &nbsp; BLoC, Clean Architecture |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" height="36" alt="PostgreSQL, MySQL, MongoDB"> |
+| **Tools & platforms** | <img src="https://skillicons.dev/icons?i=git,docker,postman,figma,vercel" height="36" alt="Git, Docker, Postman, Figma, Vercel"> &nbsp; Bitbucket, Jira, Swagger |
+| **Auth & integrations** | JWT, OAuth, Clerk, REST APIs, Gemini API |
 
-I enjoy building full-stack applications — from responsive user interfaces to backend APIs, databases, authentication systems, and deployment.
+## Featured projects
 
-My goal is to build software that solves real problems while keeping the code clean, maintainable, and scalable.
+### NextHire AI
 
-- 💼 Currently working as a **Software Engineer**.
-- 💻 Main focus: Full-Stack Web Development.
-- ⚛️ Frontend: React, Next.js, TypeScript.
-- ⚙️ Backend: Node.js, NestJS, Python, FastAPI.
-- 📱 Mobile: Flutter and Dart.
-- 🗄️ Database: PostgreSQL, MySQL, MongoDB.
-- 🤖 Exploring AI integrations and workflow automation.
-- 🤝 Open to collaboration and software engineering opportunities.
+A job finder that collects postings from public job boards and ranks them against each user's preferences. Scoring uses Gemini and falls back to a rule-based scorer when the model is unavailable. Includes saved jobs, an application tracker and an admin panel.
 
----
+`Next.js` `TypeScript` `Redux-Saga` `FastAPI` `MongoDB` `Gemini API`
 
-## 🛠️ Tech Stack
+[Live demo](https://nexthire-frontend-xi.vercel.app) · [Frontend](https://github.com/kamrulkoche/nexthire-frontend) · [Backend](https://github.com/kamrulkoche/nexthire-backend)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Doctor Tracker
 
-### 🎨 Frontend Development
+An admin application for managing doctors and their patients, with an analytics dashboard. Sessions use JWTs in HTTP-only cookies with CSRF protection, and search, filtering and pagination all run in the database. Covered by API, unit and end-to-end tests.
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" alt="Frontend">
-</p>
+`Next.js` `TypeScript` `Express` `MongoDB` `TanStack Query` `Playwright`
 
-### ⚙️ Backend Development
+[Live demo](https://doctor-tracker-frontend-inky-eta.vercel.app) · [Source](https://github.com/kamrulkoche/doctor-tracker-full-stack)
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,fastapi" alt="Backend">
-</p>
+### Arcline Rail Store
 
-### 🗄️ Databases
+An interactive storefront concept, rebuilt from a published design reference. Garments hang on a draggable rail, turn to face you on hover, and open into a 360° product view, with cart, search and filters.
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases">
-</p>
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion`
 
-</td>
+[Live demo](https://rail-store-phi.vercel.app) · [Source](https://github.com/kamrulkoche/rail-store)
 
-<td width="50%" valign="top">
+### Flutter Weather
 
-### 📱 Mobile Development
+A weather app with city search, hourly and 7-day forecasts, and a full English and Bangla interface. Features are separated into data, domain and presentation layers.
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile">
-</p>
+`Flutter` `Dart` `BLoC` `Provider` `Dio` `Open-Meteo API`
 
-### ☁️ Cloud & Deployment
+[Source](https://github.com/kamrulkoche/weather_apk)
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,vercel,linux,nginx" alt="Cloud">
-</p>
+## What I'm working on
 
-### 🔧 Development Tools
+- Building product features with Next.js on the web and Flutter on mobile, against shared REST APIs
+- Adding LLM features to applications, with validated output and sensible fallbacks
+- Going deeper into backend architecture, caching and system design
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,figma,vscode" alt="Tools">
-</p>
+## Languages across my public repositories
 
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&langs_count=6&hide=jupyter%20notebook&hide_border=true&hide_title=true&bg_color=00000000&text_color=c9d1d9">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamrulkoche&layout=compact&langs_count=6&hide=jupyter%20notebook&hide_border=true&hide_title=true&bg_color=00000000&text_color=1f2937" alt="Most used languages across public repositories">
+</picture>
 
-### Additional Experience
+## Connect
 
-- Authentication: JWT, OAuth 2.0, Clerk
-- API Documentation: Swagger / OpenAPI
-- State Management: Redux, BLoC
-- Development: REST APIs, Agile/Scrum
-- AI Integration: Gemini API and AI-powered features
+[LinkedIn](https://www.linkedin.com/in/kamrul-hasan-koche/) · [Portfolio](https://kamrul-hasan.vercel.app) · [GitHub](https://github.com/kamrulkoche)
 
----
-
-## 🚀 What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Web Applications
-
-Building responsive websites, dashboards, admin panels, and reusable UI components using React and Next.js.
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚙️ Backend & APIs
-
-Developing REST APIs, authentication systems, role-based access control, and backend business logic.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🗄️ Database Systems
-
-Working with database design, queries, search, filtering, pagination, and data integration.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📱 Mobile & AI Applications
-
-Developing Flutter applications, integrating APIs, and exploring AI-powered application features.
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Selected Project Experience
-
-| Project | Description | Technologies |
-|---|---|---|
-| Vehicle Marketplace | Vehicle listings, search, filters, authentication, auction and order workflows. | Next.js, TypeScript, FastAPI |
-| Business Website & CMS | Responsive company website, portfolio, admin dashboard and content management. | Next.js, NestJS |
-| Web Applications | Backend APIs, authentication, database integration and admin functionality. | React, Node.js, Laravel |
-| Mobile Applications | Mobile interfaces, API integration and structured state management. | Flutter, Dart, BLoC |
-
-<br>
-
-<div align="center">
-
-<a href="https://kamrul-hasan.vercel.app">
-<img src="https://img.shields.io/badge/Explore%20My%20Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-<a href="https://github.com/kamrulkoche">
-<img src="https://img.shields.io/github/followers/kamrulkoche?label=Followers&logo=github&style=for-the-badge&color=7C3AED" alt="GitHub Followers">
-</a>
-
-<a href="https://github.com/kamrulkoche?tab=repositories">
-<img src="https://img.shields.io/github/repos/kamrulkoche?label=Public%20Repositories&logo=github&style=for-the-badge&color=2563EB" alt="Public Repositories">
-</a>
-
-<a href="https://github.com/kamrulkoche?tab=repositories">
-<img src="https://img.shields.io/github/stars/kamrulkoche?label=Total%20Stars&logo=github&style=for-the-badge&color=0F766E" alt="GitHub Stars">
-</a>
-
-<br><br>
-
-<a href="https://github.com/kamrulkoche?tab=overview">
-<img src="https://img.shields.io/badge/Explore-GitHub%20Activity-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity">
-</a>
-
-<a href="https://github.com/kamrulkoche?tab=repositories">
-<img src="https://img.shields.io/badge/View-My%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
-</a>
-
-<br><br>
-
-**Want to see what I'm working on?**
-
-Check out my latest repositories, commits, and projects on GitHub.
-
-</div>
-
----
-
-## 🌱 Currently Improving
-
-<table>
-<tr>
-<td width="50%">
-
-**⚙️ Backend Architecture**
-
-Clean architecture, scalable APIs, and system design.
-
-</td>
-<td width="50%">
-
-**☁️ Cloud & DevOps**
-
-Docker, CI/CD, AWS, and deployment workflows.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🤖 AI Integration**
-
-LLM APIs, prompt engineering, and AI-powered applications.
-
-</td>
-<td width="50%">
-
-**🚀 Automation**
-
-GitHub Actions, development workflows, and automation tools.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, discussing new ideas, and exploring opportunities to build useful software.
-
-<div align="center">
-
-<a href="mailto:kamrulkoche@gmail.com">
-<img src="https://img.shields.io/badge/Email-kamrulkoche%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/kamrul-hasan-koche/">
-<img src="https://img.shields.io/badge/LinkedIn-Kamrul%20Hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/kamrulkoche">
-<img src="https://img.shields.io/badge/GitHub-kamrulkoche-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="https://kamrul-hasan.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-
-<br><br>
-
-### ⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:2563EB&height=120&section=footer" width="100%" alt="Footer">
-
-</div>
+I enjoy the whole path from a rough requirement to software someone uses, and I learn something on each one. If you're building something similar, I'd be glad to hear from you.
